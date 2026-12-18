@@ -13,7 +13,7 @@ each will be released separately when ready.
 
 | Computer | Release | Files |
 |---|---|---|
-| Mac with Apple silicon | `v0.0.1-macos-arm64` | `JobHunter-0.0.1-aarch64-apple-darwin.dmg` (recommended) or `JobHunter-0.0.1-aarch64-apple-darwin.tar.gz` |
+| Mac with Apple silicon | `v0.0.1-macos-arm64-r2` (corrected build of 0.0.1, 18 December 2026) | `JobHunter-0.0.1-aarch64-apple-darwin.dmg` (recommended) or `JobHunter-0.0.1-aarch64-apple-darwin.tar.gz` |
 
 Each platform release also contains `SHA256SUMS` and `SHA256SUMS.sig` (signed by JobHunter's release
 key) and a signed release record (`jobhunter-release.json` and `.sig`). Check your download, for example:
